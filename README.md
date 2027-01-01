@@ -17,13 +17,19 @@ You need the game already installed.
 - Joins the main server with one click
 - Shows how many players are online and how many are waiting
 - Shows the latest server updates
+- Measures FPS and performance on your own PC, and shows what slows the game down
+- Gives tips for your PC
 - English and Arabic
 
-Nothing is sent from a player's PC. The app asks the server for the player count and the news, and that is all. Server staff also get performance tools. Those ask before they send a report.
+Your measurements stay on your PC. The app asks once if it may also send your session reports to the Vision team, and it asks every time before it sends crash files. Nothing goes without your yes.
 
 ## التحميل
 
-نزل الملف من الرابط اللي فوق، فك الضغط، وافتح `VisionPulse.exe`. لو ويندوز ظهرلك رسالة حماية، دوس **More info** وبعدها **Run anyway**. بعد كده دوس العب وهتدخل السيرفر على طول. التطبيق مش بيبعت أي حاجة من جهاز اللاعب.
+نزل الملف من الرابط اللي فوق، فك الضغط، وافتح `VisionPulse.exe`. لو ويندوز ظهرلك رسالة حماية، دوس **More info** وبعدها **Run anyway**. بعد كده دوس العب وهتدخل السيرفر على طول. التطبيق كمان بيقيس الأداء على جهازك ويوريك إيه اللي بيبطأ اللعبة، ومش بيبعت أي حاجة لفريق Vision غير بموافقتك.
+
+## Terms and privacy
+
+The app asks you to accept the [terms of use and privacy notice](TERMS.md) the first time you open it. اقرا [شروط الاستخدام والخصوصية](TERMS.md).
 
 ## Contact
 
@@ -31,4 +37,4 @@ Vision RP: mohamadhajissa1@gmail.com
 
 VISION RP IS NOT APPROVED, SPONSORED, OR ENDORSED BY ROCKSTAR GAMES.
 
-<sub>SHA-256 of VisionPulse-1.0.0.zip: `dbe3669ff467d78848836e3f80658c5df3b25677b14574f1c6266cb4d379816e`</sub>
+<sub>SHA-256 of VisionPulse-1.0.0.zip: `9ef7ea0fddd39bae5ae76b9193ac6d43e3ab7f9c775ad4072099b3f7bee60ced`</sub>
