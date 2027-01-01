@@ -1,6 +1,6 @@
 # Terms of use and privacy
 
-Vision Pulse, version 3 of these terms, 31 December 2026
+Vision Pulse, version 4 of these terms, 31 December 2026
 
 ## Who we are
 
@@ -18,8 +18,8 @@ VISION RP IS NOT APPROVED, SPONSORED, OR ENDORSED BY ROCKSTAR GAMES.
 
 ## What it does on your PC
 
-- It opens the game you already have and joins the Vision RP server when you press Play.
-- If you turn on automatic checks, it starts the game in the game's own developer mode, which also unlocks extra commands in the game's console. It then asks the game to record and save its script timings, through the game's own console on your PC. This is off until you turn it on, and you can turn it off in Settings.
+- When you press Play, it opens the Vision RP server's page in your browser. You join from that page. The app does not start the game.
+- If you start the game yourself in the game's own developer mode, a resource check asks the game to record and save its script timings, through the game's own console on your PC. In the game's normal mode the app sends nothing to it. Checks that start by themselves are off until you turn them on, and you can turn them off in Settings.
 - It checks if the game is running, and keeps no list of your other programs. The Live page can show which other program uses the processor most; that name is not saved or sent.
 - It updates itself: it looks for a new version on its official download page, checks that the Vision RP team signed it, and replaces its own file when the game is closed. You can turn this off in Settings.
 - It keeps its settings in one folder in your Windows account. It starts with Windows only if you turn that on.
@@ -70,8 +70,8 @@ Vision Pulse تطبيق من فريق Vision RP لسيرفر Vision RP. تقدر
 
 ## بيعمل إيه على جهازك
 
-- بيفتح اللعبة اللي عندك ويدخلك سيرفر Vision RP لما تدوس العب.
-- لو فعلت الفحص التلقائي، بيفتح اللعبة في وضع المطورين الخاص بيها، وده كمان بيفتح أوامر إضافية في كونسول اللعبة. وبعدها بيطلب من اللعبة تسجل أوقات السكربتات وتحفظها، عن طريق كونسول اللعبة نفسها على جهازك. الاختيار ده مقفول لحد ما تفعله، وتقدر تقفله من الإعدادات.
+- لما تدوس العب، بيفتح صفحة سيرفر Vision RP في المتصفح، وإنت بتدخل من الصفحة دي. التطبيق مش بيشغل اللعبة.
+- لو إنت فتحت اللعبة بنفسك في وضع المطورين الخاص بيها، فحص السكربتات بيطلب من اللعبة تسجل أوقات السكربتات وتحفظها، عن طريق كونسول اللعبة نفسها على جهازك. وفي الوضع العادي التطبيق مش بيبعت للعبة أي حاجة. الفحص اللي بيبدأ لوحده مقفول لحد ما تفعله، وتقدر تقفله من الإعدادات.
 - بيشوف اللعبة شغالة ولا لأ، ومش بيحتفظ بأسماء البرامج التانية. صفحة القياس المباشر ممكن توريك أكتر برنامج تاني بيستهلك المعالج، والاسم ده مش بيتحفظ ولا بيتبعت.
 - بيحدث نفسه: بيدور على نسخة جديدة في صفحة التحميل الرسمية، ويتأكد إن فريق Vision RP هو اللي وقّع عليها، ويبدل ملفه هو بس واللعبة مقفولة. وتقدر تقفل ده من الإعدادات.
 - بيحفظ إعداداته في فولدر واحد في حساب ويندوز بتاعك. ومش بيفتح مع ويندوز غير لو إنت فعلت ده.
