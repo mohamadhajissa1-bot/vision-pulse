@@ -4,7 +4,7 @@
 
 ## Download
 
-**[Download Vision Pulse 1.0.0](../../releases/latest)** for Windows 10 and 11, about 0.5 MB.
+**[Download Vision Pulse 1.2.0](../../releases/latest)** for Windows 10 and 11, about 0.5 MB.
 
 1. Unzip it anywhere and open `VisionPulse.exe`.
 2. If Windows shows "Windows protected your PC", press **More info**, then **Run anyway**. The file has no paid signature yet.
@@ -19,6 +19,7 @@ You need the game already installed.
 - Shows the latest server updates
 - Measures FPS and performance on your own PC, and shows what slows the game down
 - Gives tips for your PC
+- Updates itself when the game is closed. You can turn this off in Settings
 - English and Arabic
 
 Your measurements stay on your PC. The app asks once if it may also send your session reports to the Vision team, and it asks every time before it sends crash files. Nothing goes without your yes.
@@ -37,4 +38,4 @@ Vision RP: mohamadhajissa1@gmail.com
 
 VISION RP IS NOT APPROVED, SPONSORED, OR ENDORSED BY ROCKSTAR GAMES.
 
-<sub>SHA-256 of VisionPulse-1.0.0.zip: `9ef7ea0fddd39bae5ae76b9193ac6d43e3ab7f9c775ad4072099b3f7bee60ced`</sub>
+<sub>SHA-256 of VisionPulse-1.2.0.zip: `e8752ad21c79593724cc1ee4b9c8f2cfec4b0b607fbb3786ffe6e4aa79a201ca`</sub>

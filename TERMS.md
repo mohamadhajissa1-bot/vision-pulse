@@ -1,6 +1,6 @@
 # Terms of use and privacy
 
-Vision Pulse, version 1 of these terms, 31 December 2026
+Vision Pulse, version 3 of these terms, 31 December 2026
 
 ## Who we are
 
@@ -11,20 +11,22 @@ VISION RP IS NOT APPROVED, SPONSORED, OR ENDORSED BY ROCKSTAR GAMES.
 ## What the app does not do
 
 - It does not read or change the memory of the running game.
-- It does not change, add or remove game files. The only exception is a performance check that you start yourself: the game writes its own measurement file, and the app deletes it after reading it.
-- It does not install other programs and does not download updates by itself.
+- It does not change, add or remove game files. The only exception is a performance check, which you start yourself or switch on: the game writes its own measurement file, and the app deletes it after reading it.
+- It does not install other programs.
 - It does not read your passwords, messages, pictures or browser.
 - It has no adverts.
 
 ## What it does on your PC
 
 - It opens the game you already have and joins the Vision RP server when you press Play.
+- If you turn on automatic checks, it starts the game in the game's own developer mode, which also unlocks extra commands in the game's console. It then asks the game to record and save its script timings, through the game's own console on your PC. This is off until you turn it on, and you can turn it off in Settings.
 - It checks if the game is running, and keeps no list of your other programs. The Live page can show which other program uses the processor most; that name is not saved or sent.
+- It updates itself: it looks for a new version on its official download page, checks that the Vision RP team signed it, and replaces its own file when the game is closed. You can turn this off in Settings.
 - It keeps its settings in one folder in your Windows account. It starts with Windows only if you turn that on.
 
 ## Privacy
 
-- The app asks the Vision RP server for the player count, the queue and the news. Like any website, the server sees your internet address when the app asks.
+- The app asks the Vision RP server for the player count, the queue and the news. Like any website, the server sees your internet address when the app asks. When it looks for updates, GitHub, which hosts the download page, sees it too.
 - While you play on Vision RP with the app open, it measures performance: FPS, use of the PC's parts, script timings and places on the map. These recordings are saved on your own PC.
 - Session reports are sent to the Vision RP team only if you choose yes. You can change this any time in Settings. A report holds your player name, the measurements above, your PC's parts and Windows game settings, and the name of the error if the game crashed.
 - If the game crashes, the app asks if you want to send the crash files. Nothing goes without your yes, and you are asked every time. They hold your player name, the game's own crash file, the end of its log and your PC's parts. A crash file is made by the game and can hold private details, such as account identifiers or your Windows user name.
@@ -61,20 +63,22 @@ Vision Pulse تطبيق من فريق Vision RP لسيرفر Vision RP. تقدر
 ## التطبيق مش بيعمل إيه
 
 - مش بيقرا ولا بيغير ذاكرة اللعبة وهي شغالة.
-- مش بيغير ولا بيضيف ولا بيمسح ملفات اللعبة. الاستثناء الوحيد هو فحص الأداء اللي إنت بتبدأه بنفسك: اللعبة نفسها بتكتب ملف القياس، والتطبيق بيمسحه بعد ما يقراه.
-- مش بيسطب برامج تانية ومش بينزل تحديثات من نفسه.
+- مش بيغير ولا بيضيف ولا بيمسح ملفات اللعبة. الاستثناء الوحيد هو فحص الأداء اللي إنت بتبدأه بنفسك أو بتفعله: اللعبة نفسها بتكتب ملف القياس، والتطبيق بيمسحه بعد ما يقراه.
+- مش بيسطب برامج تانية.
 - مش بيقرا كلمات السر أو الرسايل أو الصور أو المتصفح.
 - مفيهوش إعلانات.
 
 ## بيعمل إيه على جهازك
 
 - بيفتح اللعبة اللي عندك ويدخلك سيرفر Vision RP لما تدوس العب.
+- لو فعلت الفحص التلقائي، بيفتح اللعبة في وضع المطورين الخاص بيها، وده كمان بيفتح أوامر إضافية في كونسول اللعبة. وبعدها بيطلب من اللعبة تسجل أوقات السكربتات وتحفظها، عن طريق كونسول اللعبة نفسها على جهازك. الاختيار ده مقفول لحد ما تفعله، وتقدر تقفله من الإعدادات.
 - بيشوف اللعبة شغالة ولا لأ، ومش بيحتفظ بأسماء البرامج التانية. صفحة القياس المباشر ممكن توريك أكتر برنامج تاني بيستهلك المعالج، والاسم ده مش بيتحفظ ولا بيتبعت.
+- بيحدث نفسه: بيدور على نسخة جديدة في صفحة التحميل الرسمية، ويتأكد إن فريق Vision RP هو اللي وقّع عليها، ويبدل ملفه هو بس واللعبة مقفولة. وتقدر تقفل ده من الإعدادات.
 - بيحفظ إعداداته في فولدر واحد في حساب ويندوز بتاعك. ومش بيفتح مع ويندوز غير لو إنت فعلت ده.
 
 ## الخصوصية
 
-- التطبيق بيسأل سيرفر Vision RP عن عدد اللاعبين والطابور والأخبار. وزي أي موقع، السيرفر بيشوف عنوان الإنترنت بتاعك وقت السؤال.
+- التطبيق بيسأل سيرفر Vision RP عن عدد اللاعبين والطابور والأخبار. وزي أي موقع، السيرفر بيشوف عنوان الإنترنت بتاعك وقت السؤال. ولما بيدور على تحديث، GitHub اللي عليه صفحة التحميل بيشوفه برضه.
 - وإنت بتلعب على Vision RP والتطبيق مفتوح، بيقيس الأداء: الـ FPS واستخدام أجزاء الجهاز وأوقات السكربتات وأماكن الخريطة. التسجيلات دي بتتحفظ على جهازك إنت.
 - تقارير الجلسات بتتبعت لفريق Vision RP بس لو إنت وافقت، وتقدر تغير ده في أي وقت من الإعدادات. التقرير فيه اسمك في السيرفر والقياسات دي ومواصفات جهازك وإعدادات الألعاب في ويندوز، واسم الخطأ لو اللعبة عملت كراش.
 - لو اللعبة عملت كراش، التطبيق بيسألك لو عايز تبعت ملفات الكراش. مفيش حاجة بتتبعت من غير موافقتك، وبتتسأل كل مرة. الملفات فيها اسمك في السيرفر وملف الكراش بتاع اللعبة وآخر جزء من سجلها ومواصفات جهازك. ملف الكراش بتعمله اللعبة نفسها، وممكن يكون فيه بيانات خاصة زي معرفات الحساب أو اسم المستخدم في ويندوز.
